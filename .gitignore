@@ -1,0 +1,50 @@
+# Git worktrees & agent execution artifacts
+.worktrees/
+*.patch
+
+# Byte-compiled / Python packaging
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Testing, linting & type-checking caches
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+.ruff_cache/
+.mypy_cache/
+.hypothesis/
+
+# Local databases & fixture runtime files
+*.db
+*.sqlite
+*.sqlite3
+postgres_data/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# IDE & OS noise
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs & LangGraph/sandbox scratch output
+logs/
+*.log
