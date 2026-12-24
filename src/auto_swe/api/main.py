@@ -11,7 +11,7 @@ from auto_swe.graph.workflow import build_workflow
 from auto_swe.sandbox.worktree import WorktreeManager
 
 APP_DSN = "postgresql://postgres:postgres@localhost:5432/auto_swe"
-REPO_ROOT = Path("tests/fixtures/banking_app").resolve()
+REPO_ROOT = Path(".").resolve()
 
 app = FastAPI(title="Auto-SWE Control Plane", version="0.1.0")
 worktree_manager = WorktreeManager(REPO_ROOT)
